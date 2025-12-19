@@ -1,6 +1,6 @@
-# 🔐 Steganography Tool - LSB Encoding
+# 🔐 PyStegano-LSB - Steganography Tool
 
-A powerful yet simple Python tool for hiding secret messages inside images using LSB (Least Significant Bit) steganography. Perfect for secure communication via WhatsApp, email, or any file-sharing platform!
+A robust Python CLI tool for LSB (Least Significant Bit) steganography. Hide secret messages in images with high PSNR (40dB+) and built-in bypasses for social media compression. Perfect for secure communication via WhatsApp, email, or any file-sharing platform!
 
 ## ✨ Features
 
@@ -13,7 +13,7 @@ A powerful yet simple Python tool for hiding secret messages inside images using
 - 🎨 **Interactive CLI** - User-friendly command-line interface
 - 🔍 **Image comparison** - Compare original and encoded images
 
-## � Quick Start
+## 🚀 Quick Start
 
 ### Installation
 
@@ -118,7 +118,7 @@ The maximum message length depends on image size:
 - Anyone with this tool can decode the message
 - For sensitive data, encrypt the message first before encoding
 
-## � Sharing Methods
+## 📤 Sharing Methods
 
 ### ✅ WORKS (Preserves hidden message):
 - **Email** (Gmail, Outlook) - Attach as file
@@ -137,20 +137,20 @@ The maximum message length depends on image size:
 ## 🎯 Use Cases
 
 - 📝 Secure note sharing
-- � Password transmission
-- � Private communication
+- 🔑 Password transmission
+- 💬 Private communication
 - 🎨 Digital watermarking
-- �️ Covert messaging
-- � Educational purposes
+- 🕵️ Covert messaging
+- 📚 Educational purposes
 
-## � Requirements
+## 📦 Requirements
 
 - Python 3.7+
 - Pillow (PIL) >= 10.0.0
 - NumPy >= 1.24.0
 - Requests >= 2.31.0
 
-## � Example Workflow
+## 💡 Example Workflow
 
 ```bash
 # 1. Encode a message
@@ -174,7 +174,7 @@ Select image: vacation_plans.png
 ✅ Message: "Meet me at the cafe at 3pm"
 ```
 
-## � Troubleshooting
+## 🔧 Troubleshooting
 
 **Q: "No hidden message found" error?**
 - Make sure the image contains an encoded message
@@ -191,7 +191,7 @@ Select image: vacation_plans.png
 - The visual difference should be imperceptible
 - Use option 3 to compare images
 
-## � License
+## 📄 License
 
 This project is open source and available for educational purposes.
 
